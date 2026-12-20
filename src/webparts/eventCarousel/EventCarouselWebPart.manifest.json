@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "76147820-80f3-42bb-a1a0-8077b3f27749",
+  "alias": "EventCarouselWebPart",
+  "componentType": "WebPart",
+
+  // The "*" signifies that the version should be taken from the package.json
+  "version": "*",
+  "manifestVersion": 2,
+
+  // If true, the component can only be installed on sites where Custom Script is allowed.
+  // Components that allow authors to embed arbitrary script code should set this to true.
+  // https://support.office.com/en-us/article/Turn-scripting-capabilities-on-or-off-1f2c515f-5d7e-448a-9fd7-835da935584f
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "8f3d2c4e-5b1a-4c7e-9d2f-6a1b3c5d7e90",
+    "group": { "default": "LOOP" },
+    "title": { "default": "Event Carousel" },
+    "description": { "default": "Shows upcoming events from your calendars as a sliding carousel." },
+    "iconImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiM3QTNGRDgiLz48cmVjdCB4PSIxNCIgeT0iMTciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzMyIgcng9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTE0IDI3aDM2IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0yNCAxMnY5TTQwIDEydjkiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSIyMSIgeT0iMzMiIHdpZHRoPSI2IiBoZWlnaHQ9IjUiIHJ4PSIxIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMjkiIHk9IjMzIiB3aWR0aD0iNiIgaGVpZ2h0PSI1IiByeD0iMSIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjM3IiB5PSIzMyIgd2lkdGg9IjYiIGhlaWdodD0iNSIgcng9IjEiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSIyMSIgeT0iNDEiIHdpZHRoPSI2IiBoZWlnaHQ9IjUiIHJ4PSIxIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMjkiIHk9IjQxIiB3aWR0aD0iNiIgaGVpZ2h0PSI1IiByeD0iMSIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==",
+    "properties": {
+      "title": "Upcoming events",
+      "slidesCount": 3,
+      "daysAhead": 90,
+      "maxEvents": 20,
+      "showAddEvent": true,
+      "allEvents": "",
+      "includeSiteEvents": true,
+      "extraCalendars": "",
+      "showOutlookEvents": false,
+      "includeSiteGroup": true,
+      "outlookGroups": "",
+      "showPortalSetup": false
+    }
+  }]
+}

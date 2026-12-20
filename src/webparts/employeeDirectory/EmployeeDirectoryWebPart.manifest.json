@@ -1,0 +1,28 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "4081b26f-dff7-481c-bc07-36c9bc0655d4",
+  "alias": "EmployeeDirectoryWebPart",
+  "componentType": "WebPart",
+
+  // The "*" signifies that the version should be taken from the package.json
+  "version": "*",
+  "manifestVersion": 2,
+
+  // If true, the component can only be installed on sites where Custom Script is allowed.
+  // Components that allow authors to embed arbitrary script code should set this to true.
+  // https://support.office.com/en-us/article/Turn-scripting-capabilities-on-or-off-1f2c515f-5d7e-448a-9fd7-835da935584f
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "8f3d2c4e-5b1a-4c7e-9d2f-6a1b3c5d7e90",
+    "group": { "default": "LOOP" },
+    "title": { "default": "Employee Directory" },
+    "description": { "default": "Search and browse people in your organization." },
+    "iconImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwRTdBNTUiLz48Y2lyY2xlIGN4PSI0MiIgY3k9IjI1IiByPSI2IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuNyIvPjxwYXRoIGQ9Ik0zMyA0OWMwLTggNC0xMiA5LTEyczEwIDQgMTAgMTJ6IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuNyIvPjxjaXJjbGUgY3g9IjI2IiBjeT0iMjQiIHI9IjgiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTIgNTBjMC05IDYtMTQgMTQtMTRzMTQgNSAxNCAxNHoiIGZpbGw9IiNmZmYiLz48L3N2Zz4=",
+    "properties": {
+      "description": "employee-directory"
+    }
+  }]
+}

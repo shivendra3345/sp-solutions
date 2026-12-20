@@ -25,12 +25,30 @@
           "manifest": "./src/webparts/dptPage/DptPageWebPart.manifest.json"
         }
       ]
+    },
+    "event-carousel-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/eventCarousel/EventCarouselWebPart.js",
+          "manifest": "./src/webparts/eventCarousel/EventCarouselWebPart.manifest.json"
+        }
+      ]
+    },
+    "employee-directory-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/employeeDirectory/EmployeeDirectoryWebPart.js",
+          "manifest": "./src/webparts/employeeDirectory/EmployeeDirectoryWebPart.manifest.json"
+        }
+      ]
     }
   },
   "externals": {},
   "localizedResources": {
     "BannerWebPartStrings": "lib/webparts/banner/loc/{locale}.js",
     "TopNavFooterApplicationCustomizerStrings": "lib/extensions/topNavFooter/loc/{locale}.js",
-    "DptPageWebPartStrings": "lib/webparts/dptPage/loc/{locale}.js"
+    "DptPageWebPartStrings": "lib/webparts/dptPage/loc/{locale}.js",
+    "EventCarouselWebPartStrings": "lib/webparts/eventCarousel/loc/{locale}.js",
+    "EmployeeDirectoryWebPartStrings": "lib/webparts/employeeDirectory/loc/{locale}.js"
   }
 }

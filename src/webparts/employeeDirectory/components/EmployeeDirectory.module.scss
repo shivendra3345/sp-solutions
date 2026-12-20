@@ -1,0 +1,111 @@
+@import '~office-ui-fabric-react/dist/sass/References.scss';
+
+.employeeDirectory {
+  overflow: hidden;
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+}
+
+.welcome {
+  text-align: center;
+}
+
+.welcomeImage {
+  width: 100%;
+  max-width: 420px;
+}
+
+.links {
+  a {
+    text-decoration: none;
+    color: "[theme:link, default:#03787c]";
+    color: var(--link); // note: CSS Custom Properties support is limited to modern browsers only
+
+    &:hover {
+      text-decoration: underline;
+      color: "[theme:linkHovered, default: #014446]";
+      color: var(--linkHovered); // note: CSS Custom Properties support is limited to modern browsers only
+    }
+  }
+}
+.alphabet-filter,.user-list-container{
+  display: block;
+}
+.alphabet-filter span{
+  display: flex;
+  padding: 10px;
+  background: darkblue;
+  color: #fff;
+}
+.alphabet-filter span:active{
+  background: lightblue;
+  color: #000;
+}
+
+.user-card{
+  display: grid;
+  border: 1px solid gray;
+  background: azure;
+  padding: 10px;
+  
+}
+
+.userList {
+  display: flex;
+  flex-wrap: wrap;  
+}
+.userList span{
+  padding: 10px 12px;
+  background: #0b2434;
+  margin: 0px 5px;   
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+.userList span:hover{   
+  background: #239AD7;
+}
+.userCards {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.userCard {
+  margin: 10px;  
+  border: 1px solid #ccc;  
+  padding: 10px;
+  width: 158px;
+  
+}
+.userCard:hover {
+  background: #ccc; 
+  box-shadow: 0 4px 4px -4px rgba(0,0,0,0.24);
+  transition: all .4s cubic-bezier(0.4, 0.0, 0.2, 1);
+  border: 1px solid gainsboro; 
+}
+
+.userCard img{
+  border-radius: 50%;
+  margin: auto 28%;
+  padding: 2px;
+}
+.userCard h3,.userCard p{
+  white-space: nowrap;   
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: normal;
+  font-size: 16px;
+  text-align: center;
+}
+
+.userInfo {
+  margin-top: 10px;
+}
+ .userInfo span , .userInfo a{
+  margin-left: 5px;
+}
+
